@@ -1,3 +1,2 @@
-python-telegram-bot==20.3
-selenium
+python-telegram-bot==13.15
 requests
